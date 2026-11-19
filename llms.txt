@@ -1,0 +1,22 @@
+# Yigit Bayram · Mobile Games
+
+> Independent developer Yigit Bayram publishes free mobile games for iPhone and Android. This hub lists the games and links to their official pages, support pages and App Store listings.
+
+## Games
+
+- Last Orbit: Space Defense — free tower-defense strategy game (iOS, Android). App Store: https://apps.apple.com/app/last-orbit-space-defense/id6830081160 · Official site: https://luzyak.github.io/last-orbit/ · Support: https://luzyak.github.io/lastorbit-support/
+- Hero Agency: Last Bus — mobile game (English, Turkish, Spanish, Russian). App Store: https://apps.apple.com/app/id6821114994 · Support: https://luzyak.github.io/herolastbus/
+- NUMI Rows & Columns — number puzzle, announced; not yet released.
+
+## Facts
+
+- Developer: Yigit Bayram (independent, individual Apple developer account).
+- Business model: free to play; optional ads and in-app purchases, depending on the game. Nothing competitive is sold.
+- Contact: bayramelmaios@gmail.com
+
+## Pages
+
+- https://luzyak.github.io/
+- https://luzyak.github.io/last-orbit/
+- https://luzyak.github.io/lastorbit-support/
+- https://luzyak.github.io/herolastbus/
