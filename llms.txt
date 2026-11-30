@@ -1,22 +1,25 @@
-# Yigit Bayram · Mobile Games
+# Luzyak Games
 
-> Independent developer Yigit Bayram publishes free mobile games for iPhone and Android. This hub lists the games and links to their official pages, support pages and App Store listings.
+> Luzyak Games is a one-person indie game studio run by Yigit Bayram. It makes mobile games in Unity. This hub lists the games and links to their official pages, support pages and App Store listings.
 
 ## Games
 
-- Last Orbit: Space Defense — free tower-defense strategy game (iOS, Android). App Store: https://apps.apple.com/app/last-orbit-space-defense/id6830081160 · Official site: https://luzyak.github.io/last-orbit/ · Support: https://luzyak.github.io/lastorbit-support/
-- Hero Agency: Last Bus — mobile game (English, Turkish, Spanish, Russian). App Store: https://apps.apple.com/app/id6821114994 · Support: https://luzyak.github.io/herolastbus/
-- NUMI Rows & Columns — number puzzle, announced; not yet released.
+- Last Orbit: Space Defense — free tower-defense strategy game with invisible mines (iOS; Android in closed testing). App Store: https://apps.apple.com/app/id6830081160 · Official site: https://luzyak.github.io/last-orbit/ · Support: https://luzyak.github.io/lastorbit-support/
+- Last Orbit: Revenge — free turn-based squad tactics (iOS). App Store: https://apps.apple.com/app/id6838425144 · Support: https://luzyak.github.io/lastorbit-support/revenge/ · Trailer: https://youtu.be/kub7xUdIr84
+- NUMI Rows Columns — free number puzzle, 10 languages (iOS). App Store: https://apps.apple.com/app/id6836790423 · Support: https://luzyak.github.io/numi/
+- Hero Agency: Last Bus — narrative superhero-agency strategy (English, Turkish, Spanish, Russian). First chapter free, one-time unlock, no ads. App Store: https://apps.apple.com/app/id6821114994 · Support: https://luzyak.github.io/herolastbus/
 
 ## Facts
 
-- Developer: Yigit Bayram (independent, individual Apple developer account).
-- Business model: free to play; optional ads and in-app purchases, depending on the game. Nothing competitive is sold.
+- Studio: Luzyak Games, developer Yigit Bayram (independent).
 - Contact: bayramelmaios@gmail.com
+- Social: YouTube https://www.youtube.com/@luzyakgames · Instagram https://www.instagram.com/luzyakgames/ · X https://x.com/luzyakgames · TikTok https://www.tiktok.com/@luzyakgames · Bluesky https://bsky.app/profile/luzyakgames.bsky.social
 
 ## Pages
 
 - https://luzyak.github.io/
 - https://luzyak.github.io/last-orbit/
 - https://luzyak.github.io/lastorbit-support/
+- https://luzyak.github.io/lastorbit-support/revenge/
+- https://luzyak.github.io/numi/
 - https://luzyak.github.io/herolastbus/

@@ -41,3 +41,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://luzyak.github.io/sitemap.xml
+Sitemap: https://luzyak.github.io/last-orbit/sitemap.xml

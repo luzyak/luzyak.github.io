@@ -3,19 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yigit Bayram · Mobile Games</title>
-<meta name="description" content="Independent mobile games by Yigit Bayram for iPhone and Android: Last Orbit: Space Defense (tower defense) and Hero Agency: Last Bus.">
+<title>Luzyak Games · Indie Games by Yigit Bayram</title>
+<meta name="description" content="Luzyak Games is a one-person indie game studio: Last Orbit: Space Defense (tower defense), Last Orbit: Revenge (turn-based squad tactics), NUMI (number puzzle) and Hero Agency: Last Bus (narrative strategy).">
 <link rel="canonical" href="https://luzyak.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yigit Bayram · Mobile Games">
-<meta property="og:description" content="Independent mobile games for iPhone and Android by Yigit Bayram.">
+<meta property="og:title" content="Luzyak Games · Indie Games">
+<meta property="og:description" content="One-person indie game studio. Sci-fi strategy, squad tactics, a number puzzle and a rainy superhero agency.">
 <meta property="og:url" content="https://luzyak.github.io/">
+<meta property="og:image" content="https://luzyak.github.io/last-orbit/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","name":"Mobile games by Yigit Bayram","itemListElement":[
-{"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"Last Orbit: Space Defense","alternateName":"Last Orbit","url":"https://luzyak.github.io/last-orbit/","description":"Free tower-defense strategy game for iPhone and Android: lay invisible mines, command a small fleet in real time and hold the last orbit against endless waves.","gamePlatform":["iOS","Android"],"genre":["Tower defense","Strategy","Science fiction"],"playMode":"SinglePlayer","inLanguage":["en","tr"],"contentRating":"Apple 12+","author":{"@type":"Person","name":"Yigit Bayram"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/last-orbit-space-defense/id6830081160"]}},
-{"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"Hero Agency: Last Bus","url":"https://luzyak.github.io/herolastbus/","gamePlatform":["iOS","Android"],"inLanguage":["en","tr","es","ru"],"author":{"@type":"Person","name":"Yigit Bayram"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6821114994"]}}
-]}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://luzyak.github.io/#org","name":"Luzyak Games","url":"https://luzyak.github.io/","founder":{"@type":"Person","name":"Yigit Bayram"},"email":"bayramelmaios@gmail.com","sameAs":["https://www.youtube.com/@luzyakgames","https://www.instagram.com/luzyakgames/","https://x.com/luzyakgames","https://www.tiktok.com/@luzyakgames","https://bsky.app/profile/luzyakgames.bsky.social"]},
+{"@type":"ItemList","name":"Games by Luzyak Games","itemListElement":[
+{"@type":"ListItem","position":1,"item":{"@type":"VideoGame","name":"Last Orbit: Space Defense","url":"https://luzyak.github.io/last-orbit/","description":"Free tower-defense strategy game: lay invisible mines, command a small fleet in real time and hold the last orbit against endless waves.","gamePlatform":["iOS","Android"],"genre":["Tower defense","Strategy","Science fiction"],"publisher":{"@id":"https://luzyak.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6830081160"]}},
+{"@type":"ListItem","position":2,"item":{"@type":"VideoGame","name":"Last Orbit: Revenge","url":"https://luzyak.github.io/lastorbit-support/revenge/","description":"Turn-based squad tactics: drop from orbit, move cover to cover and read your odds on every shot.","gamePlatform":["iOS"],"genre":["Turn-based tactics","Strategy","Science fiction"],"publisher":{"@id":"https://luzyak.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6838425144"]}},
+{"@type":"ListItem","position":3,"item":{"@type":"VideoGame","name":"NUMI Rows Columns","url":"https://luzyak.github.io/numi/","description":"Number puzzle: spin rows and columns, line up equal numbers and chain combos.","gamePlatform":["iOS"],"genre":["Puzzle"],"publisher":{"@id":"https://luzyak.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://apps.apple.com/app/id6836790423"]}},
+{"@type":"ListItem","position":4,"item":{"@type":"VideoGame","name":"Hero Agency: Last Bus","url":"https://luzyak.github.io/herolastbus/","description":"Narrative strategy: run a small superhero agency in a rainy city and choose who gets on the last bus.","gamePlatform":["iOS"],"inLanguage":["en","tr","es","ru"],"publisher":{"@id":"https://luzyak.github.io/#org"},"sameAs":["https://apps.apple.com/app/id6821114994"]}}
+]}]}
 </script>
 <style>
 :root{color-scheme:dark;--bg:#070b14;--panel:#0f1626;--line:#223049;--text:#e6eaf2;--muted:#9aa5b8;--accent:#ffb547;--cyan:#6fd3ff}
@@ -26,43 +32,51 @@ a{color:var(--cyan)}
 header{padding:56px 0 24px}
 h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px}
 .lead{color:var(--muted);max-width:640px;margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;padding:12px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px;padding:12px 0 40px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
 .card h2{font-size:21px;margin:0}
 .card p{margin:0;color:var(--muted)}
 .card .links{margin-top:auto;display:flex;gap:14px;flex-wrap:wrap}
 .tag{display:inline-block;font-size:13px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:2px 10px;width:max-content}
-.soon{opacity:.7}
+.social{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 8px}
 footer{border-top:1px solid var(--line);color:var(--muted);padding:22px 0 40px;font-size:14px}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<h1>Yigit Bayram · Mobile Games</h1>
-<p class="lead">Independent games for iPhone and Android, made by one developer. Free to play; optional ads and in-app purchases.</p>
+<h1>Luzyak Games</h1>
+<p class="lead">A one-person indie game studio by Yigit Bayram. Sci-fi strategy, squad tactics, a number puzzle and a rainy superhero agency, all made solo in Unity.</p>
 </header>
 <main class="grid">
 <section class="card">
-<span class="tag">iOS · Android · Free</span>
+<span class="tag">Tower defense · Free</span>
 <h2><a href="/last-orbit/">Last Orbit: Space Defense</a></h2>
-<p>Tower-defense strategy in orbit. Lay invisible mines, command a small fleet in real time and hold the last orbit against endless waves of seven alien civilisations.</p>
-<div class="links"><a href="/last-orbit/">Official site</a><a href="https://apps.apple.com/app/last-orbit-space-defense/id6830081160">App Store</a><a href="/lastorbit-support/">Support</a></div>
+<p>Lay invisible mines, command a small fleet in real time and hold the last orbit against endless waves of seven alien civilisations.</p>
+<div class="links"><a href="/last-orbit/">Official site</a><a href="https://apps.apple.com/app/id6830081160?ct=website">App Store</a><a href="/lastorbit-support/">Support</a></div>
 </section>
 <section class="card">
-<span class="tag">iOS · Android · Free</span>
-<h2>Hero Agency: Last Bus</h2>
-<p>Mobile game in English, Turkish, Spanish and Russian. Support, FAQ and privacy policy are on the game's page.</p>
-<div class="links"><a href="https://apps.apple.com/app/id6821114994">App Store</a><a href="/herolastbus/">Support</a></div>
+<span class="tag">Turn-based tactics · Free</span>
+<h2><a href="/lastorbit-support/revenge/">Last Orbit: Revenge</a></h2>
+<p>Lead a squad of clones against an alien hive. Drop from orbit, move cover to cover and read your odds on every shot.</p>
+<div class="links"><a href="https://apps.apple.com/app/id6838425144?ct=website">App Store</a><a href="https://youtu.be/kub7xUdIr84">Trailer</a><a href="/lastorbit-support/revenge/">Support</a></div>
 </section>
-<section class="card soon">
-<span class="tag">Coming soon</span>
-<h2>NUMI Rows &amp; Columns</h2>
-<p>Number puzzle: rotate rows and columns and merge equal numbers. Announced here before release; store links will appear when it is live.</p>
+<section class="card">
+<span class="tag">Number puzzle · Free</span>
+<h2><a href="/numi/">NUMI Rows Columns</a></h2>
+<p>Spin a row or column, line up three equal numbers and watch the chain go. Bombs, combos and ten languages.</p>
+<div class="links"><a href="https://apps.apple.com/app/id6836790423?ct=website">App Store</a><a href="/numi/">Support</a></div>
+</section>
+<section class="card">
+<span class="tag">Narrative strategy</span>
+<h2><a href="/herolastbus/">Hero Agency: Last Bus</a></h2>
+<p>Run a small superhero agency in a rainy city. You don't choose what happens out there; you choose who gets on the bus. First chapter free, no ads.</p>
+<div class="links"><a href="https://apps.apple.com/app/id6821114994?ct=website">App Store</a><a href="/herolastbus/">Support</a></div>
 </section>
 </main>
 <footer class="wrap">
-<p>Developer: Yigit Bayram · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></p>
+<p class="social"><a href="https://www.youtube.com/@luzyakgames">YouTube</a><a href="https://www.instagram.com/luzyakgames/">Instagram</a><a href="https://x.com/luzyakgames">X</a><a href="https://www.tiktok.com/@luzyakgames">TikTok</a><a href="https://bsky.app/profile/luzyakgames.bsky.social">Bluesky</a></p>
+<p>Luzyak Games · Yigit Bayram · <a href="mailto:bayramelmaios@gmail.com">bayramelmaios@gmail.com</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a></p>
 </footer>
 </div>
 </body>
