@@ -8,6 +8,7 @@
 - Last Orbit: Revenge — free turn-based squad tactics (iOS). App Store: https://apps.apple.com/app/id6838425144 · Support: https://luzyak.github.io/lastorbit-support/revenge/ · Trailer: https://youtu.be/kub7xUdIr84
 - NUMI Rows Columns — free number puzzle, 10 languages (iOS). App Store: https://apps.apple.com/app/id6836790423 · Support: https://luzyak.github.io/numi/
 - Hero Agency: Last Bus — narrative superhero-agency strategy (English, Turkish, Spanish, Russian). First chapter free, one-time unlock, no ads. App Store: https://apps.apple.com/app/id6821114994 · Support: https://luzyak.github.io/herolastbus/
+- Cube Fall Crew — free physics shooter: curve the ball, blast the links, drop the cube towers; 12 languages (iOS). App Store: https://apps.apple.com/app/id6841523520 · Site & support: https://luzyak.github.io/cubefallcrew/ · Privacy: https://luzyak.github.io/cubefallcrew/privacy.html
 
 ## Facts
 
@@ -23,3 +24,4 @@
 - https://luzyak.github.io/lastorbit-support/revenge/
 - https://luzyak.github.io/numi/
 - https://luzyak.github.io/herolastbus/
+- https://luzyak.github.io/cubefallcrew/
