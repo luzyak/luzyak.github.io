@@ -10,6 +10,7 @@
 - Hero Agency: Last Bus — narrative superhero-agency strategy (English, Turkish, Spanish, Russian). First chapter free, one-time unlock, no ads. App Store: https://apps.apple.com/app/id6821114994 · Support: https://luzyak.github.io/herolastbus/
 - Cube Fall Crew — free physics shooter: curve the ball, blast the links, drop the cube towers; 12 languages (iOS). App Store: https://apps.apple.com/app/id6841523520 · Site & support: https://luzyak.github.io/cubefallcrew/ · Privacy: https://luzyak.github.io/cubefallcrew/privacy.html
 - Pirate Cannon Waves — free naval action game: broadside cannon battles, pirate gang lords, sea dragons and open-sea voyages; 10 languages (iOS). App Store: https://apps.apple.com/app/id6842521232 · Site & support: https://luzyak.github.io/piratecannon/ · Privacy: https://luzyak.github.io/piratecannon/privacy.html
+- Block Bonk Heroes — arcade block-breaking game: five heroes, five materials, five mini games and an endless campaign; 8 languages (iOS, coming soon). Site & support: https://luzyak.github.io/blockbonkheroes/ · Privacy: https://luzyak.github.io/blockbonkheroes/privacy.html
 
 ## Facts
 
@@ -27,3 +28,4 @@
 - https://luzyak.github.io/herolastbus/
 - https://luzyak.github.io/cubefallcrew/
 - https://luzyak.github.io/piratecannon/
+- https://luzyak.github.io/blockbonkheroes/
