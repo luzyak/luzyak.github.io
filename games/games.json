@@ -2,5 +2,6 @@
   {"id": "spacedefense", "name": "Last Orbit: Space Defense", "tag": "Tower defense", "text": "Lay invisible mines, command a small fleet and hold the last orbit against endless alien waves.", "appstore": "6830081160", "icon": "icons/spacedefense.jpg"},
   {"id": "revenge", "name": "Last Orbit: Revenge", "tag": "Squad tactics", "text": "Turn-based squad tactics: drop from orbit, take cover and outflank an alien hive.", "appstore": "6838425144", "icon": "icons/revenge.jpg"},
   {"id": "numi", "name": "NUMI Rows Columns", "tag": "Number puzzle", "text": "Spin rows and columns, line up equal numbers and chain huge combos.", "appstore": "6836790423", "icon": "icons/numi.jpg"},
-  {"id": "herolastbus", "name": "Hero Agency: Last Bus", "tag": "Story & strategy", "text": "Run a small superhero agency in a rainy city and decide who gets on the last bus.", "appstore": "6821114994", "icon": "icons/herolastbus.jpg"}
+  {"id": "herolastbus", "name": "Hero Agency: Last Bus", "tag": "Story & strategy", "text": "Run a small superhero agency in a rainy city and decide who gets on the last bus.", "appstore": "6821114994", "icon": "icons/herolastbus.jpg"},
+  {"id": "cubefallcrew", "name": "Cube Fall Crew", "tag": "Physics puzzle", "text": "Curve your shot into the weak link, hit BLAST and drop the whole cube tower.", "appstore": "6841523520", "icon": "icons/cubefallcrew.jpg"}
 ]
